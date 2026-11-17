@@ -10,7 +10,7 @@ import (
 func PreparePort(port string) (string, error) {
 	// Checks if the port is empty
 	if port == "" {
-		return "", errors.New("port cannot be empty")
+		return "", errors.New("Port cannot be empty")
 	}
 
 	// Removes trailing spaces
@@ -24,7 +24,7 @@ func PreparePort(port string) (string, error) {
 
 	// Checks if in correct range
 	if portNum < 1 || portNum > 65535 {
-		return "", errors.New("port number must be between 1 & 65535")
+		return "", errors.New("Port number must be between 1 & 65535")
 	}
 
 	// Returns the port
